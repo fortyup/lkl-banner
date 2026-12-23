@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <title>League of Legends</title>
+  <defs>
+    <linearGradient id="gold" x1="0" x2="0.8" y1="0" y2="1">
+      <stop stop-color="#f8dfa2"/>
+      <stop offset=".48" stop-color="#d5aa5c"/>
+      <stop offset="1" stop-color="#ad772d"/>
+    </linearGradient>
+  </defs>
+  <circle cx="12" cy="12" r="10.8" fill="#0b394a" stroke="url(#gold)" stroke-width="1.5"/>
+  <circle cx="12" cy="12" r="9.5" fill="none" stroke="#051e2a" stroke-width=".5"/>
+  <!-- L silhouette adapted from the Simple Icons League of Legends mark (CC0). -->
+  <path d="m1.912 0 1.212 2.474v19.053L1.912 24h14.73l1.337-4.682H8.33V0Z" fill="url(#gold)" transform="translate(4.5 3.6) scale(.7)" stroke="#071e28" stroke-width=".45" stroke-linejoin="round"/>
+</svg>
