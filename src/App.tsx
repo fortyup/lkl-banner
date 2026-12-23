@@ -592,7 +592,17 @@ export default function App() {
 
       <footer className="app-footer">
         <span className="footer-season">{t.footerSeason}</span>
-        <span className="footer-credit">{t.footerCredit}</span>
+        <span className="footer-credit">
+          {t.footerCredit} · {t.footerAuthor}{' '}
+          <a
+            className="footer-author"
+            href="https://x.com/fortyup_"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            fortyup_
+          </a>
+        </span>
       </footer>
     </div>
   );

@@ -40,6 +40,7 @@ export interface Translations {
   teamsLabel: string;
   ceoLabel: string;
   footerCredit: string;
+  footerAuthor: string;
   footerSeason: string;
   avatarLabel: string;
   safeAreaLabel: string;
@@ -95,6 +96,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     teamsLabel: 'ÉQUIPES LKL · SAISON 2027',
     ceoLabel: 'CEO',
     footerCredit: 'Outil fan non officiel · Basé sur l’identité de lkl.gg',
+    footerAuthor: 'Fait par',
     footerSeason: 'LKL · SAISON 2027',
     avatarLabel: 'PHOTO X',
     safeAreaLabel: 'ZONE PROTÉGÉE',
@@ -148,6 +150,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     teamsLabel: 'LKL TEAMS · SEASON 2027',
     ceoLabel: 'CEO',
     footerCredit: 'Unofficial fan tool · Inspired by lkl.gg branding',
+    footerAuthor: 'Made by',
     footerSeason: 'LKL · SEASON 2027',
     avatarLabel: 'X AVATAR',
     safeAreaLabel: 'SAFE ZONE',
