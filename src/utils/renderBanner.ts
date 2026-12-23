@@ -1007,6 +1007,7 @@ export async function renderBannerToCanvas(
   const SAFE_TOP_Y = 148;
   const SAFE_BOTTOM_Y = BANNER_HEIGHT - 144;
   const RIGHT_CONTENT_SHIFT = 48;
+  const CITY_BADGE_SHIFT = 24;
 
   const prefix = config.showPrefix ? config.customPrefix || team.tag : '';
   const pseudo = config.pseudo;
@@ -1056,7 +1057,7 @@ export async function renderBannerToCanvas(
 
     // Top-left city badge (inside universal safe zone)
     if (config.showCity) {
-      drawCityBadge(ctx, team, flagImg, SAFE_PAD_X, SAFE_TOP_Y, 'left', isLight, accent);
+      drawCityBadge(ctx, team, flagImg, SAFE_PAD_X + CITY_BADGE_SHIFT, SAFE_TOP_Y, 'left', isLight, accent);
     }
 
     // Top-right LKL brand mark (inside universal safe zone)
@@ -1093,7 +1094,7 @@ export async function renderBannerToCanvas(
 
     // Top-left city badge only for clubs (avoid duplicating LKL mark when LKL Officiel is selected)
     if (config.showCity && !team.isLeague) {
-      drawCityBadge(ctx, team, flagImg, textLeftX, 240, 'left', isLight, accent);
+      drawCityBadge(ctx, team, flagImg, textLeftX + CITY_BADGE_SHIFT, 240, 'left', isLight, accent);
     } else if (!config.showLeagueMark) {
       drawLeagueWatermark(ctx, crestImg, wordmarkImg, textLeftX, 240, 'left', isLight, accent);
     }
