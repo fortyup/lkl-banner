@@ -39,8 +39,8 @@ Create custom Twitter / X profile banners inspired by [LKL](https://x.com/LaLKL_
 ## Installation
 
 ```bash
-git clone <repository-url>
-cd <project-directory>
+git clone https://github.com/fortyup/lkl-banner
+cd lkl-banner
 npm ci
 ```
 
